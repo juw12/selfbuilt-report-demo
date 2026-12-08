@@ -1,0 +1,1191 @@
+{
+ "as_of": "2026-11-30",
+ "checks": [
+  {
+   "left": "266 lines read",
+   "name": "Every line of the export is accounted for",
+   "note": "titles, repeated headers, blank lines, total rows and unreadable lines are counted, never ignored",
+   "right": "237 kept + 29 not transactions",
+   "status": "ok"
+  },
+  {
+   "left": "1,079,055.92 total row",
+   "name": "Our total equals the export's own total row",
+   "note": "if these differ, a transaction was lost or misread",
+   "right": "1,079,055.92 sum of kept rows",
+   "status": "ok"
+  },
+  {
+   "left": "81 transactions",
+   "name": "Every transaction of the month sits on a report line",
+   "note": "",
+   "right": "81 on report lines (1 of them on 'Unmapped')",
+   "status": "ok"
+  },
+  {
+   "left": "3,680.39 ledger",
+   "name": "Net profit on the page equals the ledger to the cent, apart from rounding",
+   "note": "rounding difference -0.39; each line is rounded to the dollar, totals add the rounded lines",
+   "right": "3,680 on the page",
+   "status": "ok"
+  },
+  {
+   "left": "3 months with transactions",
+   "name": "Dates form an unbroken run of months",
+   "note": "03/11/2026 is read day-first (3 November); a misread date would land in a stray month",
+   "right": "Sep 2026 to Nov 2026",
+   "status": "ok"
+  },
+  {
+   "left": "106,508.72 open invoices",
+   "name": "Receivables buckets add up to the open invoices",
+   "note": "",
+   "right": "106,510 in the buckets",
+   "status": "ok"
+  }
+ ],
+ "commentary": [
+  "Revenue for {{month}} was {{revenue}}, {{revenue.change.amount}} ({{revenue.change.pct}}) higher than October and {{revenue.budget.amount}} ({{revenue.budget.pct}}) below budget. The larger shortfall was Sales - Wholesale, {{revenue.short}} under its budget.",
+  "Gross margin was {{margin}}, against {{margin.prior}} in October and {{margin.budget}} in the budget. Cost of sales grew {{cogs.growth}} while revenue grew {{revenue.growth}}.",
+  "Operating expenses were {{opex}}, {{opex.budget}} over budget. Furthest over budget: Repairs & maintenance, {{over0.amount}} over (mainly \u201cCold-room chiller compressor replacement\u201d, {{over0.item}} on {{over0.date}}, not seen in earlier months). Furthest under budget: Marketing, {{under.amount}} under.",
+  "Net profit was {{net}} (October: {{net.prior}}; budget: {{net.budget}}).",
+  "Customers owe {{owed}} in total; {{owed.pastdue}} of it is past its due date. {{owed.old}} is more than {{threshold}} days overdue. The largest is Charlie Canteen: {{worst.amount}} on invoice {{worst.invoice}}, {{worst.days}} days overdue.",
+  "{{review}} items need a person to look before this report is final (see \u201cNeeds review\u201d on the last page)."
+ ],
+ "company": "Demo Wholesale Foods (made-up company)",
+ "counts": {
+  "account names standardised": 174,
+  "amounts turned from text into numbers": 172,
+  "blank lines": 18,
+  "dates put into one format": 174,
+  "header rows": 6,
+  "lines read": 266,
+  "title lines": 4,
+  "total rows": 1,
+  "transactions kept": 237
+ },
+ "cover": true,
+ "facts": {
+  "cogs.growth": {
+   "source": "Profit and loss table, Total cost of sales, change %",
+   "text": "8.9%"
+  },
+  "margin": {
+   "source": "Profit and loss table, Gross margin",
+   "text": "33.6%"
+  },
+  "margin.budget": {
+   "source": "Profit and loss table, Gross margin",
+   "text": "35.8%"
+  },
+  "margin.prior": {
+   "source": "Profit and loss table, Gross margin",
+   "text": "34.4%"
+  },
+  "month": {
+   "source": "Report month",
+   "text": "November 2026"
+  },
+  "net": {
+   "source": "Profit and loss table, Net profit",
+   "text": "S$3,680"
+  },
+  "net.budget": {
+   "source": "Profit and loss table, Net profit",
+   "text": "S$19,800"
+  },
+  "net.prior": {
+   "source": "Profit and loss table, Net profit",
+   "text": "S$9,395"
+  },
+  "opex": {
+   "source": "Profit and loss table, Total operating expenses",
+   "text": "S$60,477"
+  },
+  "opex.budget": {
+   "source": "Profit and loss table, Total operating expenses, vs budget",
+   "text": "S$7,277"
+  },
+  "over0.amount": {
+   "source": "Differences from budget table, Repairs & maintenance",
+   "text": "S$6,889"
+  },
+  "over0.date": {
+   "source": "Differences from budget table, Repairs & maintenance",
+   "text": "12 Nov 2026"
+  },
+  "over0.item": {
+   "source": "Differences from budget table, Repairs & maintenance",
+   "text": "S$6,800"
+  },
+  "owed": {
+   "source": "Receivables table, Total",
+   "text": "S$106,510"
+  },
+  "owed.old": {
+   "source": "Receivables table, 61-90 days + Over 90 days",
+   "text": "S$26,260"
+  },
+  "owed.pastdue": {
+   "source": "Receivables table, Past due",
+   "text": "S$54,690"
+  },
+  "revenue": {
+   "source": "Profit and loss table, Total revenue",
+   "text": "S$194,913"
+  },
+  "revenue.budget.amount": {
+   "source": "Profit and loss table, Total revenue, vs budget",
+   "text": "S$9,087"
+  },
+  "revenue.budget.pct": {
+   "source": "Profit and loss table, Total revenue, vs budget",
+   "text": "4.5%"
+  },
+  "revenue.change.amount": {
+   "source": "Profit and loss table, Total revenue, change",
+   "text": "S$13,769"
+  },
+  "revenue.change.pct": {
+   "source": "Profit and loss table, Total revenue, change",
+   "text": "7.6%"
+  },
+  "revenue.growth": {
+   "source": "Profit and loss table, Total revenue, change %",
+   "text": "7.6%"
+  },
+  "revenue.short": {
+   "source": "Differences from budget table, Sales - Wholesale",
+   "text": "S$7,298"
+  },
+  "review": {
+   "source": "Needs review list",
+   "text": "3"
+  },
+  "threshold": {
+   "source": "Receivables table, row More than 60 days overdue",
+   "text": "60"
+  },
+  "under.amount": {
+   "source": "Differences from budget table, Marketing",
+   "text": "S$1,602"
+  },
+  "worst.amount": {
+   "source": "Overdue invoices table",
+   "text": "S$18,420"
+  },
+  "worst.days": {
+   "source": "Overdue invoices table",
+   "text": "80"
+  },
+  "worst.invoice": {
+   "source": "Overdue invoices table",
+   "text": "INV-2608"
+  }
+ },
+ "month": "2026-11",
+ "months": [
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "pl": {
+  "exact": {
+   "2026-09": {
+    "Bank charges": "352.93",
+    "Delivery & vehicle": "5811.18",
+    "Freight inwards": "6247.70",
+    "Marketing": "2987.61",
+    "Professional fees": "1500.00",
+    "Purchases": "108943.17",
+    "Rent": "9500.00",
+    "Repairs & maintenance": "797.98",
+    "Salaries & CPF": "28278.50",
+    "Sales - Online": "21049.78",
+    "Sales - Wholesale": "151327.02",
+    "Software & subscriptions": "1105.76",
+    "Utilities": "2115.17"
+   },
+   "2026-10": {
+    "Bank charges": "342.96",
+    "Delivery & vehicle": "6105.15",
+    "Freight inwards": "6498.13",
+    "Marketing": "3175.67",
+    "Professional fees": "1500.00",
+    "Purchases": "112388.34",
+    "Rent": "9500.00",
+    "Repairs & maintenance": "595.57",
+    "Salaries & CPF": "28256.10",
+    "Sales - Online": "22802.59",
+    "Sales - Wholesale": "158341.14",
+    "Software & subscriptions": "1103.46",
+    "Utilities": "2284.12"
+   },
+   "2026-11": {
+    "Bank charges": "363.76",
+    "Delivery & vehicle": "7270.50",
+    "Freight inwards": "7362.73",
+    "Marketing": "1398.22",
+    "Professional fees": "1500.00",
+    "Purchases": "122142.71",
+    "Rent": "9500.00",
+    "Repairs & maintenance": "7889.14",
+    "Salaries & CPF": "28812.40",
+    "Sales - Online": "22211.11",
+    "Sales - Wholesale": "172702.03",
+    "Software & subscriptions": "1154.80",
+    "Unmapped: Suspense": "1250.00",
+    "Utilities": "2588.49"
+   }
+  },
+  "exact_net": "3680.39",
+  "gross": {
+   "actual": 65407,
+   "budget": 73000,
+   "prior": 62258
+  },
+  "lines": [
+   {
+    "actual": 172702,
+    "budget": 180000,
+    "name": "Sales - Wholesale",
+    "prior": 158341,
+    "section": "Revenue",
+    "source_lines": [
+     179,
+     183,
+     184,
+     185,
+     192,
+     194,
+     195,
+     196,
+     205,
+     206,
+     218,
+     220,
+     222,
+     225,
+     226,
+     230,
+     231,
+     238,
+     246,
+     251,
+     254,
+     256,
+     262
+    ]
+   },
+   {
+    "actual": 22211,
+    "budget": 24000,
+    "name": "Sales - Online",
+    "prior": 22803,
+    "section": "Revenue",
+    "source_lines": [
+     182,
+     187,
+     188,
+     200,
+     212,
+     217,
+     223,
+     244,
+     255,
+     261
+    ]
+   },
+   {
+    "actual": 122143,
+    "budget": 124000,
+    "name": "Purchases",
+    "prior": 112388,
+    "section": "Cost of sales",
+    "source_lines": [
+     177,
+     189,
+     204,
+     215,
+     216,
+     228,
+     233,
+     234,
+     241,
+     242,
+     243,
+     248,
+     258,
+     259
+    ]
+   },
+   {
+    "actual": 7363,
+    "budget": 7000,
+    "name": "Freight inwards",
+    "prior": 6498,
+    "section": "Cost of sales",
+    "source_lines": [
+     199,
+     208,
+     219,
+     240,
+     245,
+     257
+    ]
+   },
+   {
+    "actual": 28812,
+    "budget": 28000,
+    "name": "Salaries & CPF",
+    "prior": 28256,
+    "section": "Operating expenses",
+    "source_lines": [
+     249,
+     250
+    ]
+   },
+   {
+    "actual": 9500,
+    "budget": 9500,
+    "name": "Rent",
+    "prior": 9500,
+    "section": "Operating expenses",
+    "source_lines": [
+     178
+    ]
+   },
+   {
+    "actual": 2588,
+    "budget": 2200,
+    "name": "Utilities",
+    "prior": 2284,
+    "section": "Operating expenses",
+    "source_lines": [
+     213,
+     227
+    ]
+   },
+   {
+    "actual": 7271,
+    "budget": 6500,
+    "name": "Delivery & vehicle",
+    "prior": 6105,
+    "section": "Operating expenses",
+    "source_lines": [
+     180,
+     186,
+     201,
+     207,
+     214,
+     224,
+     232,
+     239,
+     264,
+     265
+    ]
+   },
+   {
+    "actual": 1398,
+    "budget": 3000,
+    "name": "Marketing",
+    "prior": 3176,
+    "section": "Operating expenses",
+    "source_lines": [
+     181,
+     190,
+     193
+    ]
+   },
+   {
+    "actual": 1155,
+    "budget": 1100,
+    "name": "Software & subscriptions",
+    "prior": 1103,
+    "section": "Operating expenses",
+    "source_lines": [
+     235,
+     236,
+     237
+    ]
+   },
+   {
+    "actual": 1500,
+    "budget": 1500,
+    "name": "Professional fees",
+    "prior": 1500,
+    "section": "Operating expenses",
+    "source_lines": [
+     209
+    ]
+   },
+   {
+    "actual": 7889,
+    "budget": 1000,
+    "name": "Repairs & maintenance",
+    "prior": 596,
+    "section": "Operating expenses",
+    "source_lines": [
+     210,
+     260
+    ]
+   },
+   {
+    "actual": 364,
+    "budget": 400,
+    "name": "Bank charges",
+    "prior": 343,
+    "section": "Operating expenses",
+    "source_lines": [
+     197,
+     198,
+     221
+    ]
+   },
+   {
+    "actual": 1250,
+    "budget": null,
+    "name": "Unmapped: Suspense",
+    "prior": 0,
+    "section": "Unmapped",
+    "source_lines": [
+     263
+    ]
+   }
+  ],
+  "margin": {
+   "actual": "33.6",
+   "budget": "35.8",
+   "prior": "34.4"
+  },
+  "net": {
+   "actual": 3680,
+   "budget": 19800,
+   "prior": 9395
+  },
+  "totals": {
+   "Cost of sales": {
+    "actual": 129506,
+    "budget": 131000,
+    "prior": 118886
+   },
+   "Operating expenses": {
+    "actual": 60477,
+    "budget": 53200,
+    "prior": 52863
+   },
+   "Revenue": {
+    "actual": 194913,
+    "budget": 204000,
+    "prior": 181144
+   },
+   "Unmapped": {
+    "actual": 1250,
+    "budget": null,
+    "prior": 0
+   }
+  }
+ },
+ "prior": "2026-10",
+ "raw_sample": [
+  "   1  Demo Wholesale Foods (made-up company)",
+  "   2  General ledger transactions 01/09/2026 to 30/11/2026",
+  "   3  Exported 01/12/2026 09:14",
+  "   4  ",
+  "   5  Date,Account,Description,Ref,Amount",
+  "   6  1 Sep 2026,RENT,Warehouse rent,GL-00001,\"S$9,500.00\"",
+  "   7  2026-09-02,SALES-WHOLESALE,Restaurant orders,GL-00002,\"7,746.07\"",
+  "   8  3 Sep 2026,COGS,Supplier invoice - dry goods,GL-00003,\"8,976.51\"",
+  "   9  2026-09-03,Wholesale sales,Restaurant orders,GL-00004,\" 9,823.18 \"",
+  "  10  03/09/2026,sales wholesale,Sales invoice run - wholesale,GL-00005,6521.66",
+  "   ...",
+  "  52  17/09/2026,Software and subscriptions,Phone and internet,GL-00045,435.82",
+  "  53  ",
+  "  54  Date,Account,Description,Ref,Amount",
+  "  55  18/09/2026,Delivery and vehicle,Van servicing,GL-00046,S$782.85",
+  "   ...",
+  "  73  25/09/2026,Sales - Wholesale,Credit note - goods returned,GL-00063,\"(1,096.84)\"",
+  "   ...",
+  " 264  09/11/2026,Delivery & vehicle,Diesel,GL-90002, 184.60 ",
+  " 265  09/11/2026,Delivery & vehicle,Diesel,GL-90002,184.60",
+  " 266  ,,Total,,\"1,079,055.92\""
+ ],
+ "receivables": {
+  "bucket_totals": [
+   51820,
+   28430,
+   0,
+   22000,
+   4260
+  ],
+  "by_customer": [
+   [
+    "Charlie Canteen",
+    7822,
+    7638,
+    0,
+    18420,
+    0,
+    33880
+   ],
+   [
+    "Golf Grill",
+    4057,
+    2564,
+    0,
+    3580,
+    4260,
+    14461
+   ],
+   [
+    "Bravo Bistro",
+    11116,
+    1730,
+    0,
+    0,
+    0,
+    12846
+   ],
+   [
+    "Alpha Cafe",
+    3761,
+    7839,
+    0,
+    0,
+    0,
+    11600
+   ],
+   [
+    "Delta Deli",
+    10725,
+    0,
+    0,
+    0,
+    0,
+    10725
+   ],
+   [
+    "Echo Eatery",
+    6053,
+    2853,
+    0,
+    0,
+    0,
+    8906
+   ],
+   [
+    "Hotel Hawker Stall",
+    8286,
+    0,
+    0,
+    0,
+    0,
+    8286
+   ],
+   [
+    "Foxtrot Foods",
+    0,
+    5806,
+    0,
+    0,
+    0,
+    5806
+   ]
+  ],
+  "exact_total": "106508.72",
+  "overdue": [
+   {
+    "amount": "4260.00",
+    "bucket": 4,
+    "customer": "Golf Grill",
+    "days": 103,
+    "due": "2026-08-19",
+    "issued": "2026-07-20",
+    "number": "INV-2601",
+    "outstanding": "4260.00",
+    "paid": "0.00",
+    "shown": 4260
+   },
+   {
+    "amount": "3579.56",
+    "bucket": 3,
+    "customer": "Golf Grill",
+    "days": 89,
+    "due": "2026-09-02",
+    "issued": "2026-08-03",
+    "number": "INV-2604",
+    "outstanding": "3579.56",
+    "paid": "0.00",
+    "shown": 3580
+   },
+   {
+    "amount": "18420.00",
+    "bucket": 3,
+    "customer": "Charlie Canteen",
+    "days": 80,
+    "due": "2026-09-11",
+    "issued": "2026-08-12",
+    "number": "INV-2608",
+    "outstanding": "18420.00",
+    "paid": "0.00",
+    "shown": 18420
+   },
+   {
+    "amount": "7838.66",
+    "bucket": 1,
+    "customer": "Alpha Cafe",
+    "days": 17,
+    "due": "2026-11-13",
+    "issued": "2026-10-14",
+    "number": "INV-2633",
+    "outstanding": "7838.66",
+    "paid": "0.00",
+    "shown": 7839
+   },
+   {
+    "amount": "7638.20",
+    "bucket": 1,
+    "customer": "Charlie Canteen",
+    "days": 17,
+    "due": "2026-11-13",
+    "issued": "2026-10-14",
+    "number": "INV-2634",
+    "outstanding": "7638.20",
+    "paid": "0.00",
+    "shown": 7638
+   },
+   {
+    "amount": "5805.75",
+    "bucket": 1,
+    "customer": "Foxtrot Foods",
+    "days": 17,
+    "due": "2026-11-13",
+    "issued": "2026-10-14",
+    "number": "INV-2635",
+    "outstanding": "5805.75",
+    "paid": "0.00",
+    "shown": 5806
+   },
+   {
+    "amount": "2853.12",
+    "bucket": 1,
+    "customer": "Echo Eatery",
+    "days": 9,
+    "due": "2026-11-21",
+    "issued": "2026-10-22",
+    "number": "INV-2637",
+    "outstanding": "2853.12",
+    "paid": "0.00",
+    "shown": 2853
+   },
+   {
+    "amount": "1729.93",
+    "bucket": 1,
+    "customer": "Bravo Bistro",
+    "days": 3,
+    "due": "2026-11-27",
+    "issued": "2026-10-28",
+    "number": "INV-2639",
+    "outstanding": "1729.93",
+    "paid": "0.00",
+    "shown": 1730
+   },
+   {
+    "amount": "2564.06",
+    "bucket": 1,
+    "customer": "Golf Grill",
+    "days": 3,
+    "due": "2026-11-27",
+    "issued": "2026-10-28",
+    "number": "INV-2641",
+    "outstanding": "2564.06",
+    "paid": "0.00",
+    "shown": 2564
+   }
+  ],
+  "rows": [
+   {
+    "amount": "4260.00",
+    "bucket": 4,
+    "customer": "Golf Grill",
+    "days": 103,
+    "due": "2026-08-19",
+    "issued": "2026-07-20",
+    "number": "INV-2601",
+    "outstanding": "4260.00",
+    "paid": "0.00",
+    "shown": 4260
+   },
+   {
+    "amount": "3579.56",
+    "bucket": 3,
+    "customer": "Golf Grill",
+    "days": 89,
+    "due": "2026-09-02",
+    "issued": "2026-08-03",
+    "number": "INV-2604",
+    "outstanding": "3579.56",
+    "paid": "0.00",
+    "shown": 3580
+   },
+   {
+    "amount": "18420.00",
+    "bucket": 3,
+    "customer": "Charlie Canteen",
+    "days": 80,
+    "due": "2026-09-11",
+    "issued": "2026-08-12",
+    "number": "INV-2608",
+    "outstanding": "18420.00",
+    "paid": "0.00",
+    "shown": 18420
+   },
+   {
+    "amount": "7838.66",
+    "bucket": 1,
+    "customer": "Alpha Cafe",
+    "days": 17,
+    "due": "2026-11-13",
+    "issued": "2026-10-14",
+    "number": "INV-2633",
+    "outstanding": "7838.66",
+    "paid": "0.00",
+    "shown": 7839
+   },
+   {
+    "amount": "7638.20",
+    "bucket": 1,
+    "customer": "Charlie Canteen",
+    "days": 17,
+    "due": "2026-11-13",
+    "issued": "2026-10-14",
+    "number": "INV-2634",
+    "outstanding": "7638.20",
+    "paid": "0.00",
+    "shown": 7638
+   },
+   {
+    "amount": "5805.75",
+    "bucket": 1,
+    "customer": "Foxtrot Foods",
+    "days": 17,
+    "due": "2026-11-13",
+    "issued": "2026-10-14",
+    "number": "INV-2635",
+    "outstanding": "5805.75",
+    "paid": "0.00",
+    "shown": 5806
+   },
+   {
+    "amount": "2853.12",
+    "bucket": 1,
+    "customer": "Echo Eatery",
+    "days": 9,
+    "due": "2026-11-21",
+    "issued": "2026-10-22",
+    "number": "INV-2637",
+    "outstanding": "2853.12",
+    "paid": "0.00",
+    "shown": 2853
+   },
+   {
+    "amount": "1729.93",
+    "bucket": 1,
+    "customer": "Bravo Bistro",
+    "days": 3,
+    "due": "2026-11-27",
+    "issued": "2026-10-28",
+    "number": "INV-2639",
+    "outstanding": "1729.93",
+    "paid": "0.00",
+    "shown": 1730
+   },
+   {
+    "amount": "2564.06",
+    "bucket": 1,
+    "customer": "Golf Grill",
+    "days": 3,
+    "due": "2026-11-27",
+    "issued": "2026-10-28",
+    "number": "INV-2641",
+    "outstanding": "2564.06",
+    "paid": "0.00",
+    "shown": 2564
+   },
+   {
+    "amount": "6911.97",
+    "bucket": 0,
+    "customer": "Delta Deli",
+    "days": 0,
+    "due": "2026-12-03",
+    "issued": "2026-11-03",
+    "number": "INV-2642",
+    "outstanding": "6911.97",
+    "paid": "0.00",
+    "shown": 6912
+   },
+   {
+    "amount": "4056.72",
+    "bucket": 0,
+    "customer": "Golf Grill",
+    "days": 0,
+    "due": "2026-12-03",
+    "issued": "2026-11-03",
+    "number": "INV-2643",
+    "outstanding": "4056.72",
+    "paid": "0.00",
+    "shown": 4057
+   },
+   {
+    "amount": "5756.95",
+    "bucket": 0,
+    "customer": "Hotel Hawker Stall",
+    "days": 0,
+    "due": "2026-12-03",
+    "issued": "2026-11-03",
+    "number": "INV-2644",
+    "outstanding": "5756.95",
+    "paid": "0.00",
+    "shown": 5757
+   },
+   {
+    "amount": "4823.35",
+    "bucket": 0,
+    "customer": "Bravo Bistro",
+    "days": 0,
+    "due": "2026-12-09",
+    "issued": "2026-11-09",
+    "number": "INV-2645",
+    "outstanding": "4823.35",
+    "paid": "0.00",
+    "shown": 4823
+   },
+   {
+    "amount": "1873.22",
+    "bucket": 0,
+    "customer": "Charlie Canteen",
+    "days": 0,
+    "due": "2026-12-09",
+    "issued": "2026-11-09",
+    "number": "INV-2646",
+    "outstanding": "1873.22",
+    "paid": "0.00",
+    "shown": 1873
+   },
+   {
+    "amount": "6053.07",
+    "bucket": 0,
+    "customer": "Echo Eatery",
+    "days": 0,
+    "due": "2026-12-09",
+    "issued": "2026-11-09",
+    "number": "INV-2647",
+    "outstanding": "6053.07",
+    "paid": "0.00",
+    "shown": 6053
+   },
+   {
+    "amount": "2331.67",
+    "bucket": 0,
+    "customer": "Bravo Bistro",
+    "days": 0,
+    "due": "2026-12-15",
+    "issued": "2026-11-15",
+    "number": "INV-2648",
+    "outstanding": "2331.67",
+    "paid": "0.00",
+    "shown": 2332
+   },
+   {
+    "amount": "5948.51",
+    "bucket": 0,
+    "customer": "Charlie Canteen",
+    "days": 0,
+    "due": "2026-12-15",
+    "issued": "2026-11-15",
+    "number": "INV-2649",
+    "outstanding": "5948.51",
+    "paid": "0.00",
+    "shown": 5949
+   },
+   {
+    "amount": "3813.15",
+    "bucket": 0,
+    "customer": "Delta Deli",
+    "days": 0,
+    "due": "2026-12-15",
+    "issued": "2026-11-15",
+    "number": "INV-2650",
+    "outstanding": "3813.15",
+    "paid": "0.00",
+    "shown": 3813
+   },
+   {
+    "amount": "3760.65",
+    "bucket": 0,
+    "customer": "Alpha Cafe",
+    "days": 0,
+    "due": "2026-12-23",
+    "issued": "2026-11-23",
+    "number": "INV-2651",
+    "outstanding": "3760.65",
+    "paid": "0.00",
+    "shown": 3761
+   },
+   {
+    "amount": "3960.92",
+    "bucket": 0,
+    "customer": "Bravo Bistro",
+    "days": 0,
+    "due": "2026-12-23",
+    "issued": "2026-11-23",
+    "number": "INV-2652",
+    "outstanding": "3960.92",
+    "paid": "0.00",
+    "shown": 3961
+   },
+   {
+    "amount": "2529.26",
+    "bucket": 0,
+    "customer": "Hotel Hawker Stall",
+    "days": 0,
+    "due": "2026-12-23",
+    "issued": "2026-11-23",
+    "number": "INV-2653",
+    "outstanding": "2529.26",
+    "paid": "0.00",
+    "shown": 2529
+   }
+  ],
+  "total": 106510
+ },
+ "review": [
+  {
+   "detail": "Suspense | Payment - payee not identified | 1,250.00 | 17 Nov 2026",
+   "issue": "Account not in the mapping, kept on the 'Unmapped' line",
+   "line": 263,
+   "source": "ledger_export.csv"
+  },
+  {
+   "detail": "Delivery & vehicle | Diesel | GL-90002 | 184.60 | 9 Nov 2026",
+   "issue": "Possible duplicate, kept in the totals",
+   "line": 264,
+   "source": "ledger_export.csv"
+  },
+  {
+   "detail": "Delivery & vehicle | Diesel | GL-90002 | 184.60 | 9 Nov 2026",
+   "issue": "Possible duplicate, kept in the totals",
+   "line": 265,
+   "source": "ledger_export.csv"
+  }
+ ],
+ "trend": [
+  {
+   "gross": 57186,
+   "month": "2026-09",
+   "net": 4736,
+   "revenue": 172377
+  },
+  {
+   "gross": 62258,
+   "month": "2026-10",
+   "net": 9395,
+   "revenue": 181144
+  },
+  {
+   "gross": 65407,
+   "month": "2026-11",
+   "net": 3680,
+   "revenue": 194913
+  }
+ ],
+ "variances": [
+  {
+   "actual": 172702,
+   "budget": 180000,
+   "difference": -7298,
+   "good": false,
+   "mover": {
+    "before": 57134,
+    "change": 13187,
+    "date": null,
+    "description": "Sales invoice run - wholesale",
+    "kind": "moved",
+    "now": 70321
+   },
+   "name": "Sales - Wholesale",
+   "pct": "-4.1",
+   "section": "Revenue"
+  },
+  {
+   "actual": 7889,
+   "budget": 1000,
+   "difference": 6889,
+   "good": false,
+   "mover": {
+    "before": 0,
+    "change": 6800,
+    "date": "2026-11-12",
+    "description": "Cold-room chiller compressor replacement",
+    "kind": "new",
+    "now": 6800
+   },
+   "name": "Repairs & maintenance",
+   "pct": "688.9",
+   "section": "Operating expenses"
+  },
+  {
+   "actual": 122143,
+   "budget": 124000,
+   "difference": -1857,
+   "good": true,
+   "mover": {
+    "before": 38992,
+    "change": 8736,
+    "date": null,
+    "description": "Supplier invoice - dry goods",
+    "kind": "moved",
+    "now": 47728
+   },
+   "name": "Purchases",
+   "pct": "-1.5",
+   "section": "Cost of sales"
+  },
+  {
+   "actual": 22211,
+   "budget": 24000,
+   "difference": -1789,
+   "good": false,
+   "mover": {
+    "before": 11693,
+    "change": -1310,
+    "date": null,
+    "description": "Online shop payout",
+    "kind": "moved",
+    "now": 10383
+   },
+   "name": "Sales - Online",
+   "pct": "-7.5",
+   "section": "Revenue"
+  },
+  {
+   "actual": 1398,
+   "budget": 3000,
+   "difference": -1602,
+   "good": true,
+   "mover": {
+    "before": 1308,
+    "change": -737,
+    "date": "2026-11-07",
+    "description": "Online ads",
+    "kind": "moved",
+    "now": 571
+   },
+   "name": "Marketing",
+   "pct": "-53.4",
+   "section": "Operating expenses"
+  },
+  {
+   "actual": 28812,
+   "budget": 28000,
+   "difference": 812,
+   "good": false,
+   "mover": {
+    "before": 12092,
+    "change": 4957,
+    "date": "2026-11-28",
+    "description": "CPF contributions",
+    "kind": "moved",
+    "now": 17049
+   },
+   "name": "Salaries & CPF",
+   "pct": "2.9",
+   "section": "Operating expenses"
+  },
+  {
+   "actual": 7271,
+   "budget": 6500,
+   "difference": 771,
+   "good": false,
+   "mover": {
+    "before": 1053,
+    "change": 645,
+    "date": null,
+    "description": "Van servicing",
+    "kind": "moved",
+    "now": 1698
+   },
+   "name": "Delivery & vehicle",
+   "pct": "11.9",
+   "section": "Operating expenses"
+  },
+  {
+   "actual": 2588,
+   "budget": 2200,
+   "difference": 388,
+   "good": false,
+   "mover": {
+    "before": 1420,
+    "change": 263,
+    "date": "2026-11-21",
+    "description": "Water",
+    "kind": "moved",
+    "now": 1683
+   },
+   "name": "Utilities",
+   "pct": "17.6",
+   "section": "Operating expenses"
+  },
+  {
+   "actual": 7363,
+   "budget": 7000,
+   "difference": 363,
+   "good": false,
+   "mover": {
+    "before": 3148,
+    "change": 492,
+    "date": null,
+    "description": "Port handling charges",
+    "kind": "moved",
+    "now": 3640
+   },
+   "name": "Freight inwards",
+   "pct": "5.2",
+   "section": "Cost of sales"
+  },
+  {
+   "actual": 1155,
+   "budget": 1100,
+   "difference": 55,
+   "good": false,
+   "mover": {
+    "before": 428,
+    "change": -194,
+    "date": "2026-11-24",
+    "description": "Accounting software",
+    "kind": "moved",
+    "now": 234
+   },
+   "name": "Software & subscriptions",
+   "pct": "5.0",
+   "section": "Operating expenses"
+  },
+  {
+   "actual": 364,
+   "budget": 400,
+   "difference": -36,
+   "good": true,
+   "mover": {
+    "before": 76,
+    "change": 18,
+    "date": "2026-11-10",
+    "description": "Bank service fee",
+    "kind": "moved",
+    "now": 94
+   },
+   "name": "Bank charges",
+   "pct": "-9.0",
+   "section": "Operating expenses"
+  }
+ ]
+}

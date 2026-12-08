@@ -1,0 +1,14 @@
+Account,Type,Also written as
+Sales - Wholesale,Revenue,Wholesale sales
+Sales - Online,Revenue,Online shop sales
+Purchases,Cost of sales,Cost of goods sold | COGS
+Freight inwards,Cost of sales,Freight in
+Salaries & CPF,Operating expenses,Payroll
+Rent,Operating expenses,Warehouse rent
+Utilities,Operating expenses,
+Delivery & vehicle,Operating expenses,Delivery and vehicle costs
+Marketing,Operating expenses,Advertising
+Software & subscriptions,Operating expenses,Subscriptions
+Professional fees,Operating expenses,
+Repairs & maintenance,Operating expenses,Repairs
+Bank charges,Operating expenses,

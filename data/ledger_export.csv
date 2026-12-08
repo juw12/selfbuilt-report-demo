@@ -1,0 +1,266 @@
+Demo Wholesale Foods (made-up company)
+General ledger transactions 01/09/2026 to 30/11/2026
+Exported 01/12/2026 09:14
+
+Date,Account,Description,Ref,Amount
+1 Sep 2026,RENT,Warehouse rent,GL-00001,"S$9,500.00"
+2026-09-02,SALES-WHOLESALE,Restaurant orders,GL-00002,"7,746.07"
+3 Sep 2026,COGS,Supplier invoice - dry goods,GL-00003,"8,976.51"
+2026-09-03,Wholesale sales,Restaurant orders,GL-00004," 9,823.18 "
+03/09/2026,sales wholesale,Sales invoice run - wholesale,GL-00005,6521.66
+04/09/2026,Delivery and vehicle,Courier top-up,GL-00006, 502.88 
+2026-09-04,Wholesale sales,Sales invoice run - wholesale,GL-00007,"S$4,525.22"
+4 Sep 2026,SALES-WHOLESALE,Wholesale orders batch,GL-00008," 8,534.22 "
+4 Sep 2026,SALES-WHOLESALE,Wholesale orders batch,GL-00009,"7,010.19"
+2026-09-05,PROFESSIONAL FEES,Monthly bookkeeping fee,GL-00010,"1,500.00"
+05/09/2026,sales wholesale,Sales invoice run - wholesale,GL-00011,"4,635.95"
+06/09/2026,Sales - Online,Online orders batch,GL-00012,"1,537.11"
+07/09/2026,PURCHASES,Supplier invoice - frozen,GL-00013,"S$5,543.25"
+07/09/2026,COGS,Supplier invoice - frozen,GL-00014,"S$9,666.69"
+07/09/2026,Online shop sales,Online shop payout,GL-00015,"S$1,602.72"
+7 Sep 2026,Wholesale sales,Wholesale orders batch,GL-00016,"6,131.51"
+08/09/2026,FREIGHT INWARDS,Port handling charges,GL-00017,"1,254.35"
+,,,,
+09/09/2026,Delivery and vehicle,Courier top-up,GL-00018,582.49
+09/09/2026,Advertising,Printed flyers,GL-00019,718.18
+09/09/2026,Purchases,Supplier invoice - produce,GL-00020,"S$5,590.20"
+09/09/2026,Sales-Online,Online shop payout,GL-00021," 1,643.69 "
+2026-09-09,Wholesale sales,Sales invoice run - wholesale,GL-00022," 5,675.75 "
+11 Sep 2026,DELIVERY & VEHICLE,ERP and parking,GL-00023,S$831.94
+11/09/2026,COGS,Supplier invoice - dry goods,GL-00024,"S$8,484.39"
+2026-09-11,PURCHASES,Supplier invoice - dry goods,GL-00025,8706.38
+11 Sep 2026,SALES-WHOLESALE,Sales invoice run - wholesale,GL-00026,8891.76
+12 Sep 2026,Bank charges,Bank service fee,GL-00027,138.02
+12/09/2026,Freight in,Inbound freight,GL-00028,1080.04
+2026-09-12,Online shop sales,Online orders batch,GL-00029,"2,007.55"
+12/09/2026,Sales - Online,Online shop payout,GL-00030,"2,809.47"
+12 Sep 2026,Online shop sales,Online shop payout,GL-00031,"1,888.78"
+12/09/2026,Sales - Wholesale,Restaurant orders,GL-00032,"S$4,664.59"
+12 Sep 2026,sales wholesale,Wholesale orders batch,GL-00033," 7,509.28 "
+13 Sep 2026,Freight in,Port handling charges,GL-00034,"1,252.66"
+,,,,
+13/09/2026,COGS,Supplier invoice - frozen,GL-00035,"S$8,248.28"
+13/09/2026,COGS,Supplier invoice - frozen,GL-00036,"S$4,746.38"
+13/09/2026,sales wholesale,Restaurant orders,GL-00037,8662.47
+13 Sep 2026,Wholesale sales,Sales invoice run - wholesale,GL-00038," 5,006.40 "
+14/09/2026,Freight in,Inbound freight,GL-00039,"1,167.08"
+2026-09-14,utilities,Water,GL-00040,"S$1,061.75"
+15/09/2026,Wholesale sales,Wholesale orders batch,GL-00041,8011.21
+16 Sep 2026,PURCHASES,Supplier invoice - dry goods,GL-00042,"S$5,941.64"
+17/09/2026,Marketing,Trade fair deposit,GL-00043,"S$1,403.55"
+17/09/2026,Repairs & maintenance,Racking repair,GL-00044,S$519.82
+17/09/2026,Software and subscriptions,Phone and internet,GL-00045,435.82
+
+Date,Account,Description,Ref,Amount
+18/09/2026,Delivery and vehicle,Van servicing,GL-00046,S$782.85
+2026-09-18,SALES-WHOLESALE,Restaurant orders,GL-00047,"S$9,328.19"
+2026-09-19,Freight in,Inbound freight,GL-00048,S$745.43
+2026-09-19,COGS,Supplier invoice - dry goods,GL-00049,10556.81
+20/09/2026,Wholesale sales,Restaurant orders,GL-00050,"4,645.08"
+21/09/2026,Delivery and vehicle,Van servicing,GL-00051,984.43
+,,,,
+21/09/2026,Purchases,Supplier invoice - produce,GL-00052,"9,260.98"
+21/09/2026,Sales - Online,Online shop payout,GL-00053,"3,112.97"
+21/09/2026,Software & subscriptions,Online shop platform fee,GL-00054,271.39
+22 Sep 2026,Online shop sales,Online orders batch,GL-00055,"1,898.23"
+22/09/2026,utilities,Electricity,GL-00056,1053.42
+2026-09-23,PURCHASES,Supplier invoice - produce,GL-00057," 7,931.61 "
+23/09/2026,Sales - Online,Online orders batch,GL-00058,1985.51
+24/09/2026,Marketing,Online ads,GL-00059,865.88
+24 Sep 2026,Wholesale sales,Sales invoice run - wholesale,GL-00060,"5,804.98"
+25/09/2026,DELIVERY & VEHICLE,Diesel,GL-00061,758.04
+25/09/2026,DELIVERY & VEHICLE,ERP and parking,GL-00062,708.50
+25/09/2026,Sales - Wholesale,Credit note - goods returned,GL-00063,"(1,096.84)"
+2026-09-25,Wholesale sales,Restaurant orders,GL-00064,5821.55
+26/09/2026,sales wholesale,Wholesale orders batch,GL-00065,"8,373.82"
+27 Sep 2026,bank charges,Transfer fee,GL-00066,88.18
+27 Sep 2026,Sales-Online,Online orders batch,GL-00067,"S$2,563.75"
+27/09/2026,Software and subscriptions,Accounting software,GL-00068,398.55
+,,,,
+2026-09-28,Payroll,CPF contributions,GL-00069," 16,494.97 "
+28 Sep 2026,Salaries and CPF,Monthly salaries,GL-00070,"S$11,783.53"
+2026-09-28,sales wholesale,Sales invoice run - wholesale,GL-00071,"5,794.19"
+29/09/2026,bank charges,Card terminal fee,GL-00072,S$126.73
+29/09/2026,Delivery and vehicle,Diesel,GL-00073, 660.05 
+29 Sep 2026,Freight in,Port handling charges,GL-00074,748.14
+29 Sep 2026,Cost of goods sold,Supplier invoice - frozen,GL-00075,"8,435.62"
+30 Sep 2026,PURCHASES,Supplier invoice - produce,GL-00076,6854.43
+2026-09-30,Repairs and maintenance,Forklift servicing,GL-00077,278.16
+2026-09-30,Sales - Wholesale,Wholesale orders batch,GL-00078," 9,306.59 "
+01/10/2026,Purchases,Supplier invoice - dry goods,GL-00079,"6,125.13"
+1 Oct 2026,RENT,Warehouse rent,GL-00080," 9,500.00 "
+01/10/2026,Wholesale sales,Restaurant orders,GL-00081,"S$4,765.78"
+1 Oct 2026,Sales - Wholesale,Restaurant orders,GL-00082,"9,329.34"
+2026-10-02,PURCHASES,Supplier invoice - produce,GL-00083,"S$7,508.92"
+02/10/2026,Sales-Online,Online orders batch,GL-00084," 1,713.42 "
+2026-10-02,Wholesale sales,Sales invoice run - wholesale,GL-00085," 7,961.18 "
+,,,,
+2026-10-03,bank charges,Card terminal fee,GL-00086, 136.56 
+2026-10-03,Delivery and vehicle,Courier top-up,GL-00087,S$769.25
+2026-10-03,Delivery and vehicle,Van servicing,GL-00088,495.60
+03/10/2026,Marketing,Printed flyers,GL-00089,794.68
+2026-10-03,Purchases,Supplier invoice - frozen,GL-00090," 7,808.55 "
+
+Date,Account,Description,Ref,Amount
+03/10/2026,SALES-WHOLESALE,Restaurant orders,GL-00091,"7,736.64"
+3 Oct 2026,sales wholesale,Sales invoice run - wholesale,GL-00092," 9,403.47 "
+2026-10-03,Sales - Wholesale,Sales invoice run - wholesale,GL-00093,"9,136.43"
+2026-10-04,Bank charges,Bank service fee,GL-00094,75.63
+04/10/2026,Cost of goods sold,Supplier invoice - frozen,GL-00095,"5,527.14"
+04/10/2026,Sales-Online,Online shop payout,GL-00096,"1,800.12"
+04/10/2026,sales wholesale,Sales invoice run - wholesale,GL-00097,"4,509.99"
+6 Oct 2026,Delivery & vehicle,Diesel,GL-00098,919.76
+2026-10-06,COGS,Supplier invoice - dry goods,GL-00099,"S$7,772.83"
+8 Oct 2026,Delivery and vehicle,ERP and parking,GL-00100,"1,050.42"
+08/10/2026,Cost of goods sold,Supplier invoice - produce,GL-00101,"S$10,900.74"
+08/10/2026,Sales - Wholesale,Restaurant orders,GL-00102,"S$8,522.10"
+,,,,
+8 Oct 2026,Sales - Wholesale,Restaurant orders,GL-00103," 4,980.00 "
+08/10/2026,SALES-WHOLESALE,Wholesale orders batch,GL-00104,"8,064.35"
+2026-10-08,Sales - Wholesale,Wholesale orders batch,GL-00105,"7,382.41"
+08/10/2026,Wholesale sales,Wholesale orders batch,GL-00106," 6,252.67 "
+10/10/2026,FREIGHT INWARDS,Port handling charges,GL-00107,"S$1,078.39"
+11 Oct 2026,Wholesale sales,Wholesale orders batch,GL-00108,6980.32
+11 Oct 2026,Software and subscriptions,Phone and internet,GL-00109, 328.78 
+12/10/2026,Online shop sales,Online orders batch,GL-00110,"1,607.55"
+13/10/2026,DELIVERY & VEHICLE,Courier top-up,GL-00111,509.69
+2026-10-13,Professional fees,Monthly bookkeeping fee,GL-00112,"1,500.00"
+14/10/2026,Freight inwards,Inbound freight,GL-00113," 1,657.57 "
+14/10/2026,Marketing,Trade fair deposit,GL-00114,"1,072.53"
+14 Oct 2026,COGS,Supplier invoice - frozen,GL-00115," 10,497.36 "
+14 Oct 2026,Sales-Online,Online orders batch,GL-00116,"2,406.91"
+14/10/2026,Sales-Online,Online shop payout,GL-00117,1756.82
+14 Oct 2026,Sales - Online,Online shop payout,GL-00118,"3,070.97"
+2026-10-15,FREIGHT INWARDS,Inbound freight,GL-00119, 772.41 
+,,,,
+15/10/2026,Sales-Online,Online shop payout,GL-00120,"2,227.68"
+15/10/2026,SALES-WHOLESALE,Credit note - goods returned,GL-00121,(628.27)
+2026-10-15,SALES-WHOLESALE,Restaurant orders,GL-00122,"7,168.89"
+17/10/2026,SALES-WHOLESALE,Wholesale orders batch,GL-00123,5392.20
+2026-10-18,bank charges,Transfer fee,GL-00124,130.77
+18 Oct 2026,Cost of goods sold,Supplier invoice - dry goods,GL-00125,"S$11,297.48"
+2026-10-18,COGS,Supplier invoice - frozen,GL-00126,"S$10,499.48"
+18/10/2026,Sales - Wholesale,Wholesale orders batch,GL-00127,"S$9,234.03"
+2026-10-19,sales wholesale,Sales invoice run - wholesale,GL-00128,"7,671.68"
+19/10/2026,SALES-WHOLESALE,Sales invoice run - wholesale,GL-00129," 6,952.94 "
+19/10/2026,utilities,Electricity,GL-00130, 864.54 
+20/10/2026,Delivery & vehicle,ERP and parking,GL-00131,S$819.19
+20 Oct 2026,Advertising,Online ads,GL-00132,"1,308.46"
+21 Oct 2026,COGS,Supplier invoice - dry goods,GL-00133,"7,096.42"
+21 Oct 2026,sales wholesale,Restaurant orders,GL-00134,"S$7,835.57"
+2026-10-22,Delivery and vehicle,Diesel,GL-00135,984.07
+
+Date,Account,Description,Ref,Amount
+22/10/2026,Sales-Online,Online orders batch,GL-00136,"S$2,585.35"
+,,,,
+22 Oct 2026,Software and subscriptions,Accounting software,GL-00137,S$427.81
+23/10/2026,Freight in,Port handling charges,GL-00138,969.72
+2026-10-23,sales wholesale,Wholesale orders batch,GL-00139,8191.46
+23/10/2026,Software and subscriptions,Online shop platform fee,GL-00140, 346.87 
+24/10/2026,Online shop sales,Online shop payout,GL-00141," 2,837.73 "
+24 Oct 2026,utilities,Water,GL-00142,"1,419.58"
+25/10/2026,Cost of goods sold,Supplier invoice - dry goods,GL-00143," 6,700.61 "
+25 Oct 2026,Repairs,Racking repair,GL-00144,S$276.24
+26/10/2026,Freight inwards,Inbound freight,GL-00145,920.57
+26/10/2026,Freight in,Port handling charges,GL-00146,"S$1,099.47"
+27 Oct 2026,Purchases,Supplier invoice - produce,GL-00147,"6,505.89"
+28/10/2026,DELIVERY & VEHICLE,Van servicing,GL-00148,557.17
+2026-10-28,Purchases,Supplier invoice - frozen,GL-00149," 6,513.39 "
+28 Oct 2026,Salaries & CPF,CPF contributions,GL-00150,"12,092.30"
+28/10/2026,Salaries and CPF,Monthly salaries,GL-00151,"16,163.80"
+28/10/2026,Sales-Online,Online orders batch,GL-00152,2796.04
+2026-10-29,Wholesale sales,Sales invoice run - wholesale,GL-00153,"S$5,384.47"
+,,,,
+29 Oct 2026,SALES-WHOLESALE,Sales invoice run - wholesale,GL-00154,"S$6,113.49"
+30/10/2026,COGS,Supplier invoice - produce,GL-00155,"7,634.40"
+30/10/2026,Repairs & maintenance,Forklift servicing,GL-00156,319.33
+1 Nov 2026,Cost of goods sold,Supplier invoice - frozen,GL-00157," 7,492.20 "
+2026-11-01,Rent,Warehouse rent,GL-00158,9500.00
+2026-11-01,Wholesale sales,Restaurant orders,GL-00159,"6,287.93"
+2 Nov 2026,DELIVERY & VEHICLE,Diesel,GL-00160,S$932.09
+2026-11-02,Advertising,Trade fair deposit,GL-00161, 542.76 
+2 Nov 2026,Sales-Online,Online shop payout,GL-00162,1640.06
+02/11/2026,SALES-WHOLESALE,Wholesale orders batch,GL-00163," 6,454.19 "
+2 Nov 2026,SALES-WHOLESALE,Wholesale orders batch,GL-00164,"S$8,015.45"
+03/11/2026,sales wholesale,Restaurant orders,GL-00165,"S$8,693.02"
+4 Nov 2026,Delivery and vehicle,Van servicing,GL-00166,"1,039.12"
+5 Nov 2026,Sales - Online,Online orders batch,GL-00167,"2,267.95"
+2026-11-05,Sales - Online,Online orders batch,GL-00168,"S$2,494.53"
+06/11/2026,COGS,Supplier invoice - produce,GL-00169,"9,685.17"
+07/11/2026,Advertising,Online ads,GL-00170,570.63
+,,,,
+07/11/2026,Wholesale sales,Restaurant orders,GL-00171,10030.60
+2026-11-09,Advertising,Printed flyers,GL-00172,284.83
+2026-11-09,Wholesale sales,Sales invoice run - wholesale,GL-00173,9740.79
+9 Nov 2026,Sales - Wholesale,Sales invoice run - wholesale,GL-00174," 10,684.82 "
+09/11/2026,SALES-WHOLESALE,Sales invoice run - wholesale,GL-00175,5271.18
+10/11/2026,Bank charges,Bank service fee,GL-00176,S$93.67
+10/11/2026,Bank charges,Transfer fee,GL-00177,S$129.40
+10/11/2026,FREIGHT INWARDS,Port handling charges,GL-00178,900.06
+10/11/2026,Sales - Online,Online orders batch,GL-00179,3225.51
+11/11/2026,Delivery and vehicle,Courier top-up,GL-00180,1130.33
+
+Date,Account,Description,Ref,Amount
+2026-11-11,COGS,Supplier invoice - produce,GL-00181,"8,858.84"
+11/11/2026,Wholesale sales,Sales invoice run - wholesale,GL-00182," 8,332.87 "
+11/11/2026,SALES-WHOLESALE,Wholesale orders batch,GL-00183,"10,352.86"
+12/11/2026,DELIVERY & VEHICLE,Diesel,GL-00184,"S$1,060.88"
+12/11/2026,Freight in,Inbound freight,GL-00185," 1,292.40 "
+12/11/2026,Professional fees,Monthly bookkeeping fee,GL-00186,"S$1,500.00"
+2026-11-12,Repairs and maintenance,Cold-room chiller compressor replacement,GL-00187,6800.00
+,,,,
+12/11/2026,Sales-Online,Online shop payout,GL-00188,2742.12
+12/11/2026,Utilities,Electricity,GL-00189,S$905.37
+2026-11-14,DELIVERY & VEHICLE,Courier top-up,GL-00190,507.02
+14 Nov 2026,Cost of goods sold,Supplier invoice - dry goods,GL-00191,"S$5,342.12"
+2026-11-14,PURCHASES,Supplier invoice - produce,GL-00192,"S$10,141.08"
+14 Nov 2026,Sales - Online,Online shop payout,GL-00193,"2,769.99"
+14 Nov 2026,sales wholesale,Wholesale orders batch,GL-00194," 5,438.82 "
+2026-11-15,FREIGHT INWARDS,Port handling charges,GL-00195,1656.13
+16/11/2026,Wholesale sales,Restaurant orders,GL-00196,8374.97
+17/11/2026,Bank charges,Card terminal fee,GL-00197, 140.69 
+17 Nov 2026,sales wholesale,Wholesale orders batch,GL-00198,"8,939.97"
+2026-11-18,Sales - Online,Online shop payout,GL-00199,"1,734.65"
+2026-11-20,DELIVERY & VEHICLE,ERP and parking,GL-00200,704.94
+21/11/2026,Sales - Wholesale,Sales invoice run - wholesale,GL-00201,10387.73
+21 Nov 2026,Sales - Wholesale,Wholesale orders batch,GL-00202," 6,885.63 "
+2026-11-21,Utilities,Water,GL-00203,"1,683.12"
+2026-11-22,Cost of goods sold,Supplier invoice - frozen,GL-00204,"S$6,673.38"
+,,,,
+22/11/2026,SALES-WHOLESALE,Sales invoice run - wholesale,GL-00205,"10,020.80"
+2026-11-23,sales wholesale,Sales invoice run - wholesale,GL-00206,"6,243.97"
+2026-11-24,Delivery and vehicle,Van servicing,GL-00207,659.34
+2026-11-24,Purchases,Supplier invoice - dry goods,GL-00208,"S$9,582.83"
+24/11/2026,PURCHASES,Supplier invoice - dry goods,GL-00209,"10,482.00"
+24 Nov 2026,Subscriptions,Accounting software,GL-00210,233.62
+24/11/2026,Software and subscriptions,Online shop platform fee,GL-00211,520.75
+2026-11-24,Subscriptions,Phone and internet,GL-00212,400.43
+25 Nov 2026,sales wholesale,Credit note - goods returned,GL-00213,"(1,294.01)"
+2026-11-26,DELIVERY & VEHICLE,ERP and parking,GL-00214,S$867.58
+2026-11-26,Freight inwards,Port handling charges,GL-00215,"1,083.61"
+26 Nov 2026,Purchases,Supplier invoice - dry goods,GL-00216," 10,988.05 "
+2026-11-26,PURCHASES,Supplier invoice - dry goods,GL-00217,"11,333.31"
+26 Nov 2026,Cost of goods sold,Supplier invoice - frozen,GL-00218,"S$6,269.71"
+26/11/2026,Sales - Online,Online orders batch,GL-00219,"2,129.76"
+27/11/2026,Freight in,Inbound freight,GL-00220,"S$1,393.00"
+27/11/2026,Sales - Wholesale,Restaurant orders,GL-00221,"5,322.80"
+,,,,
+28/11/2026,COGS,Supplier invoice - produce,GL-00222,"S$6,171.32"
+2026-11-28,Payroll,CPF contributions,GL-00223," 17,048.75 "
+28 Nov 2026,Payroll,Monthly salaries,GL-00224,"11,763.65"
+28 Nov 2026,Sales - Wholesale,Restaurant orders,GL-00225,"S$5,583.08"
+
+Date,Account,Description,Ref,Amount
+28 Nov 2026,sales wholesale,Sales invoice run - wholesale,GL-00226,"9,638.45"
+2026-11-29,Sales - Online,Online orders batch,GL-00227,"S$1,710.81"
+29 Nov 2026,SALES-WHOLESALE,Wholesale orders batch,GL-00228,8635.13
+30/11/2026,FREIGHT INWARDS,Inbound freight,GL-00229,1037.53
+2026-11-30,Purchases,Supplier invoice - frozen,GL-00230,"S$7,464.26"
+2026-11-30,PURCHASES,Supplier invoice - frozen,GL-00231,"11,658.44"
+30 Nov 2026,Repairs & maintenance,Forklift servicing,GL-00232,"1,089.14"
+30/11/2026,Sales - Online,Online shop payout,GL-00233,1495.73
+30/11/2026,SALES-WHOLESALE,Restaurant orders,GL-00234," 4,660.98 "
+17/11/2026,Suspense,Payment - payee not identified,GL-90001,"1,250.00"
+09/11/2026,Delivery & vehicle,Diesel,GL-90002, 184.60 
+09/11/2026,Delivery & vehicle,Diesel,GL-90002,184.60
+,,Total,,"1,079,055.92"

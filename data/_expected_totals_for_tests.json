@@ -1,0 +1,63 @@
+{
+  "company": "Demo Wholesale Foods (made-up company)",
+  "customers": [
+    "Alpha Cafe",
+    "Bravo Bistro",
+    "Charlie Canteen",
+    "Delta Deli",
+    "Echo Eatery",
+    "Foxtrot Foods",
+    "Golf Grill",
+    "Hotel Hawker Stall"
+  ],
+  "ledger_rows": 237,
+  "receivables_outstanding": "106508.72",
+  "totals": {
+    "2026-09": {
+      "Bank charges": "352.93",
+      "Delivery & vehicle": "5811.18",
+      "Freight inwards": "6247.70",
+      "Marketing": "2987.61",
+      "Professional fees": "1500.00",
+      "Purchases": "108943.17",
+      "Rent": "9500.00",
+      "Repairs & maintenance": "797.98",
+      "Salaries & CPF": "28278.50",
+      "Sales - Online": "21049.78",
+      "Sales - Wholesale": "151327.02",
+      "Software & subscriptions": "1105.76",
+      "Utilities": "2115.17"
+    },
+    "2026-10": {
+      "Bank charges": "342.96",
+      "Delivery & vehicle": "6105.15",
+      "Freight inwards": "6498.13",
+      "Marketing": "3175.67",
+      "Professional fees": "1500.00",
+      "Purchases": "112388.34",
+      "Rent": "9500.00",
+      "Repairs & maintenance": "595.57",
+      "Salaries & CPF": "28256.10",
+      "Sales - Online": "22802.59",
+      "Sales - Wholesale": "158341.14",
+      "Software & subscriptions": "1103.46",
+      "Utilities": "2284.12"
+    },
+    "2026-11": {
+      "Bank charges": "363.76",
+      "Delivery & vehicle": "7270.50",
+      "Freight inwards": "7362.73",
+      "Marketing": "1398.22",
+      "Professional fees": "1500.00",
+      "Purchases": "122142.71",
+      "Rent": "9500.00",
+      "Repairs & maintenance": "7889.14",
+      "Salaries & CPF": "28812.40",
+      "Sales - Online": "22211.11",
+      "Sales - Wholesale": "172702.03",
+      "Software & subscriptions": "1154.80",
+      "Unmapped: Suspense": "1250.00",
+      "Utilities": "2588.49"
+    }
+  }
+}
