@@ -5,6 +5,14 @@ can build itself from the raw exports, with checks, in about a second.
 
 Everything here is made up. "Demo Wholesale Foods" does not exist. Never put a real file in this folder.
 
+## See it first
+
+The built report, as a web page: https://juw12.github.io/selfbuilt-report-demo/out/report.html
+(cover plus 4 pages; hover an underlined figure to see which table it comes from).
+The same report as a PDF: https://juw12.github.io/selfbuilt-report-demo/out/report.pdf. The Excel numbers pack: https://juw12.github.io/selfbuilt-report-demo/out/numbers_pack.xlsx
+
+This is a demo you run with Python, not an app: there is no Windows, Mac, Android or iPhone download.
+
 ## Run it
 
     python make_sample_data.py     # writes the messy made-up exports into data/
@@ -45,3 +53,4 @@ Needs Python 3.10+ and openpyxl. No network, no AI model: the commentary is writ
 - `build_report.py` - cleaning, numbers, checks, commentary, HTML and Excel
 - `snapshot.py` - PDF and page pictures through headless Edge
 - `test_report.py` - the gates
+- `index.html` - sends the web address above to `out/report.html`
