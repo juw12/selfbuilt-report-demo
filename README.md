@@ -1,4 +1,4 @@
-# Self-building monthly report - demo (made-up data)
+﻿# Self-building monthly report - demo (made-up data)
 
 Shows one thing to a small accounting practice: the monthly management report their team builds by hand
 can build itself from the raw exports, with checks, in about a second.
@@ -54,3 +54,7 @@ Needs Python 3.10+ and openpyxl. No network, no AI model: the commentary is writ
 - `snapshot.py` - PDF and page pictures through headless Edge
 - `test_report.py` - the gates
 - `index.html` - sends the web address above to `out/report.html`
+
+## Licence
+
+MIT. See `LICENSE`. The demo is free to use and change; the made-up data is not real and proves nothing about a real firm.
