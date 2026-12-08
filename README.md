@@ -1,4 +1,4 @@
-﻿# Self-building monthly report - demo (made-up data)
+# Self-building monthly report - demo (made-up data)
 
 Shows one thing to a small accounting practice: the monthly management report their team builds by hand
 can build itself from the raw exports, with checks, in about a second.
